@@ -1,0 +1,453 @@
+
+.medicine-page {
+  min-height: 100vh;
+  background: #f6faf8;
+  color: #153b32;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.medicine-page-nav {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e7efeb;
+}
+
+.medicine-page-logo {
+  color: #123f32;
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.medicine-page-logo span,
+.medicine-page-logo strong {
+  color: #12a77a;
+}
+
+.medicine-back-link,
+.medicine-page-footer a {
+  color: #168568;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.medicine-page-hero {
+  padding: 75px 20px 65px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, #d9f5e9 0, transparent 35%),
+    radial-gradient(circle at 85% 70%, #dcefe9 0, transparent 35%),
+    #edf7f2;
+}
+
+.medicine-eyebrow {
+  color: #159b73;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.medicine-page-hero h1 {
+  margin: 18px 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  color: #123f32;
+}
+
+.medicine-page-hero h1 span {
+  color: #14a477;
+}
+
+.medicine-page-hero > p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #62766e;
+  line-height: 1.8;
+}
+
+.medicine-search-panel {
+  max-width: 690px;
+  min-height: 65px;
+  margin: 35px auto 0;
+  padding: 8px 10px 8px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e2eee8;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px #174a3510;
+}
+
+.medicine-search-panel > span {
+  font-size: 28px;
+  color: #17a47a;
+}
+
+.medicine-search-panel input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font: inherit;
+  color: #153b32;
+}
+
+.medicine-search-panel button {
+  border: none;
+  padding: 13px 19px;
+  border-radius: 10px;
+  background: #e9f7f0;
+  color: #14845f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.medicine-results {
+  max-width: 1250px;
+  margin: auto;
+  padding: 65px 25px 90px;
+}
+
+.medicine-results-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.medicine-results-heading h2 {
+  margin: 10px 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: 34px;
+}
+
+.medicine-results-heading p {
+  color: #74847c;
+}
+
+.medicine-results-heading select {
+  min-width: 170px;
+  padding: 13px;
+  border: 1px solid #dce9e2;
+  border-radius: 10px;
+  background: white;
+  color: #153b32;
+  font: inherit;
+}
+
+.medicine-result-count {
+  margin-bottom: 20px;
+  color: #718078;
+  font-size: 14px;
+}
+
+.medicine-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+  align-items: stretch;
+}
+
+.medicine-page-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  border: 1px solid #e6eee9;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 8px 25px #173d2d08;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.medicine-page-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px #173d2d14;
+}
+
+.medicine-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.medicine-card-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #e9f8f0;
+  font-size: 27px;
+}
+
+.medicine-available,
+.medicine-unavailable {
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.medicine-available {
+  background: #e6f8ee;
+  color: #16864f;
+}
+
+.medicine-unavailable {
+  background: #fff0ed;
+  color: #cf5141;
+}
+
+.medicine-card-information h3 {
+  margin: 20px 0 8px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  color: #173f33;
+}
+
+.medicine-description {
+  min-height: 43px;
+  color: #77857e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.medicine-manufacturer {
+  margin-top: 10px;
+  color: #75847c;
+  font-size: 12px;
+}
+
+.medicine-pharmacy-information {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 20px;
+  padding: 13px;
+  border-radius: 12px;
+  background: #f5faf7;
+}
+
+.medicine-pharmacy-information > span {
+  font-size: 23px;
+}
+
+.medicine-pharmacy-information strong,
+.medicine-pharmacy-information small {
+  display: block;
+}
+
+.medicine-pharmacy-information strong {
+  font-size: 13px;
+}
+
+.medicine-pharmacy-information small {
+  margin-top: 4px;
+  color: #849087;
+}
+
+.medicine-card-bottom {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #edf1ee;
+}
+
+.medicine-card-bottom small,
+.medicine-card-bottom strong {
+  display: block;
+}
+
+.medicine-card-bottom small {
+  margin-bottom: 7px;
+  color: #87938c;
+  font-size: 11px;
+}
+
+.medicine-card-bottom strong {
+  color: #148c68;
+  font-size: 17px;
+}
+
+.medicine-stock {
+  text-align: right;
+}
+
+.medicine-stock strong {
+  color: #284b3e;
+  font-size: 14px;
+}
+
+/* View Details button */
+.medicine-details-button {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #159b73, #087653);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background 0.2s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.medicine-details-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px #159b7333;
+  background: linear-gradient(135deg, #087653, #065d42);
+}
+
+.medicine-details-button:active {
+  transform: scale(0.98);
+}
+
+.medicine-details-button:focus-visible {
+  outline: 3px solid #8bd9bd;
+  outline-offset: 3px;
+}
+
+.medicine-message {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  color: #718078;
+}
+
+.medicine-message > span {
+  font-size: 40px;
+}
+
+.medicine-message h3 {
+  color: #24483b;
+}
+
+.medicine-error {
+  color: #bd413b;
+}
+
+.medicine-loader {
+  width: 34px;
+  height: 34px;
+  border: 3px solid #dceee4;
+  border-top-color: #159b73;
+  border-radius: 50%;
+  animation: medicine-spin 0.8s linear infinite;
+}
+
+@keyframes medicine-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.medicine-page-footer {
+  padding: 27px 7%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  background: #123d32;
+  color: #dcebe3;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .medicine-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .medicine-page-nav {
+    min-height: 65px;
+    padding: 0 18px;
+  }
+
+  .medicine-page-logo {
+    font-size: 21px;
+  }
+
+  .medicine-back-link {
+    font-size: 13px;
+  }
+
+  .medicine-page-hero {
+    padding: 55px 18px;
+  }
+
+  .medicine-search-panel {
+    min-height: 58px;
+    padding-left: 13px;
+    gap: 8px;
+  }
+
+  .medicine-search-panel input {
+    font-size: 13px;
+  }
+
+  .medicine-search-panel button {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .medicine-results {
+    padding: 45px 17px 65px;
+  }
+
+  .medicine-results-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .medicine-results-heading h2 {
+    font-size: 29px;
+  }
+
+  .medicine-results-heading select {
+    width: 100%;
+  }
+
+  .medicine-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medicine-page-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .medicine-page-card,
+  .medicine-details-button {
+    transition: none;
+  }
+
+  .medicine-loader {
+    animation: none;
+  }
+}

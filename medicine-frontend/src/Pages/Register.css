@@ -1,0 +1,473 @@
+
+.register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f7faf8;
+  font-family: 'DM Sans', sans-serif;
+  overflow: hidden;
+}
+
+/* LEFT VISUAL SECTION */
+
+.register-visual {
+  min-height: 100vh;
+  padding: 42px 8%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(65, 209, 157, 0.24), transparent 32%),
+    linear-gradient(145deg, #063e35, #08745b 65%, #0b9b72);
+}
+
+.register-visual::before,
+.register-visual::after {
+  content: '';
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.register-visual::before {
+  width: 430px;
+  height: 430px;
+  right: -170px;
+  top: -170px;
+}
+
+.register-visual::after {
+  width: 550px;
+  height: 550px;
+  left: -300px;
+  bottom: -280px;
+}
+
+.register-brand,
+.register-mobile-brand {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  position: relative;
+  z-index: 2;
+}
+
+.register-brand span,
+.register-mobile-brand span {
+  color: #65e6b5;
+}
+
+.register-visual-content {
+  max-width: 510px;
+  margin: auto 0;
+  position: relative;
+  z-index: 2;
+  animation: registerFade 0.8s ease both;
+}
+
+.register-tag,
+.register-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #15a878;
+  margin-bottom: 16px;
+}
+
+.register-tag {
+  color: #8af1c9;
+}
+
+.register-visual-content h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(38px, 4.5vw, 62px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  font-weight: 800;
+}
+
+.register-visual-content h1 span {
+  display: block;
+  color: #77ebbe;
+}
+
+.register-visual-content p {
+  max-width: 430px;
+  margin-top: 22px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* 3D MEDICINE ILLUSTRATION */
+
+.register-illustration {
+  height: 190px;
+  width: 230px;
+  margin: 30px auto 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  perspective: 800px;
+}
+
+.register-pill {
+  width: 125px;
+  height: 125px;
+  border-radius: 35px;
+  display: grid;
+  place-items: center;
+  font-size: 65px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  animation: registerFloat 4s ease-in-out infinite;
+  transform: rotate(-8deg);
+}
+
+.register-orbit {
+  position: absolute;
+  width: 190px;
+  height: 80px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  transform: rotate(-25deg);
+}
+
+.orbit-two {
+  transform: rotate(55deg);
+}
+
+.register-plus {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  color: #8af1c9;
+  font-size: 34px;
+  animation: registerFloat 3s ease-in-out infinite reverse;
+}
+
+.register-visual-footer {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+/* RIGHT FORM SECTION */
+
+.register-form-side {
+  min-height: 100vh;
+  padding: 40px 7%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at 100% 0%, #e9f8f1, transparent 35%),
+    #f7faf8;
+}
+
+.register-form-wrapper {
+  width: 100%;
+  max-width: 440px;
+  animation: registerFade 0.7s ease both;
+}
+
+.register-mobile-brand {
+  display: none;
+  color: #075b46;
+  margin-bottom: 35px;
+}
+
+.register-heading {
+  margin-bottom: 28px;
+}
+
+.register-heading h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(27px, 3vw, 36px);
+  letter-spacing: -1px;
+  color: #153c32;
+  font-weight: 800;
+}
+
+.register-heading p {
+  margin-top: 9px;
+  color: #81928a;
+  font-size: 14px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.register-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-field label {
+  color: #304c42;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.register-field input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dce8e1;
+  border-radius: 11px;
+  outline: none;
+  background: #ffffff;
+  color: #173d32;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.register-field input::placeholder {
+  color: #a8b5ae;
+}
+
+.register-field input:focus {
+  border-color: #119d70;
+  box-shadow: 0 0 0 4px rgba(17, 157, 112, 0.1);
+}
+
+.register-field small {
+  color: #899a91;
+  font-size: 11px;
+}
+
+.register-password-wrapper {
+  position: relative;
+}
+
+.register-password-wrapper input {
+  padding-right: 65px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #119d70;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-submit {
+  width: 100%;
+  min-height: 51px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #087a59, #11ae7b);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(8, 122, 89, 0.2);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.register-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 27px rgba(8, 122, 89, 0.27);
+}
+
+.register-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-message {
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.register-error {
+  background: #fff0f0;
+  color: #c83232;
+}
+
+.register-success {
+  background: #e9f9f1;
+  color: #087a59;
+}
+
+.register-login-text {
+  margin-top: 25px;
+  text-align: center;
+  color: #81928a;
+  font-size: 13px;
+}
+
+.register-login-text a {
+  color: #07845e;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.register-login-text a:hover {
+  text-decoration: underline;
+}
+
+.register-security-note {
+  margin-top: 35px;
+  padding-top: 18px;
+  border-top: 1px solid #e5eee8;
+  text-align: center;
+  color: #82958a;
+  font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+@keyframes registerFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-8deg);
+  }
+
+  50% {
+    transform: translateY(-13px) rotate(3deg);
+  }
+}
+
+@keyframes registerFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .register-page {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .register-visual {
+    padding: 35px 7%;
+  }
+
+  .register-form-side {
+    padding: 35px 6%;
+  }
+
+  .register-visual-content h1 {
+    font-size: 42px;
+  }
+
+  .register-illustration {
+    transform: scale(0.85);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .register-page {
+    display: block;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .register-visual {
+    display: none;
+  }
+
+  .register-form-side {
+    min-height: 100vh;
+    padding: 28px 22px;
+    align-items: flex-start;
+  }
+
+  .register-form-wrapper {
+    max-width: 480px;
+    margin: auto;
+  }
+
+  .register-mobile-brand {
+    display: inline-block;
+    font-size: 25px;
+  }
+
+  .register-heading {
+    margin-bottom: 25px;
+  }
+
+  .register-heading h2 {
+    font-size: 29px;
+  }
+
+  .register-form {
+    gap: 16px;
+  }
+
+  .register-field input {
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .register-submit {
+    min-height: 52px;
+  }
+
+  .register-security-note {
+    margin-top: 28px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .register-form-side {
+    padding: 24px 16px;
+  }
+
+  .register-heading h2 {
+    font-size: 26px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .register-page *,
+  .register-page *::before,
+  .register-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
