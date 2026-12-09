@@ -12,12 +12,12 @@ import { useEffect, useState } from 'react';
 
 import './App.css';
 
-import Login from './pages/Login';
-import Register from './pages/Register';
-import Medicines from './pages/Medicines';
-import MedicineDetails from './pages/MedicineDetails';
-import ReservationHistory from './pages/ReservationHistory';
-import PharmacyDashboard from './pages/PharmacyDashboard';
+import Login from './Pages/Login';
+import Register from './Pages/Register';
+import Medicines from './Pages/Medicines';
+import MedicineDetails from './Pages/MedicineDetails';
+import ReservationHistory from './Pages/ReservationHistory';
+import PharmacyDashboard from './Pages/PharmacyDashboard';
 
 import api from './services/api';
 
