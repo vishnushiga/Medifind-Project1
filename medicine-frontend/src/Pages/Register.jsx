@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import axios from 'axios';
 import './Register.css';
-
+import api from '../services/api';
 function Register() {
   const navigate = useNavigate();
 
@@ -34,11 +34,7 @@ function Register() {
     setLoading(true);
 
     try {
-      await axios.post(
-        'http://localhost:8080/api/auth/register',
-        formData
-      );
-
+      await api.post('/auth/register',formData);
       setSuccess('Account created successfully! Redirecting to login...');
 
       setTimeout(() => {
